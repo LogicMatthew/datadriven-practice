@@ -1,6 +1,6 @@
-# peak_shade_3471's data engineering practice
+# mateusz_garncarczyk's data engineering practice
 
-Scored work from [DataDriven](https://datadriven.io/u/peak_shade_3471), committed here as it is scored. Each folder holds the work exactly as submitted and the report it earned.
+Scored work from [DataDriven](https://datadriven.io/u/mateusz_garncarczyk), committed here as it is scored. Each folder holds the work exactly as submitted and the report it earned.
 
 <!-- datadriven:index:start -->
 

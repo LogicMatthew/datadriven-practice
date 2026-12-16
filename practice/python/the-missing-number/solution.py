@@ -1,11 +1,14 @@
 def the_missing_number(nums: list[int], n: int):
-  nums = set(nums)
-  i = 1
-  while n != 0:
-    found_missing = False
-    while not found_missing:
-      if i not in nums:
-        found_missing = True
+  i, j = 1, 0
+  while j < len(nums):
+    if i != nums[j]:
+      n -= 1
+      if n == 0:
+        return i
       i += 1
-    n -= 1
-  return i - 1
+    else:
+      i += 1
+      j += 1
+  if len(nums) == 0:
+    return n
+  return nums[-1] + n
