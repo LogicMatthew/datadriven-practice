@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mateusz_garncarczyk), comm
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [The Missing Number](./practice/python/the-missing-number) | Python | Hard | 2026-12-13 |
-| [The Running Total](./practice/python/the-running-total) | Python | Easy | 2026-12-13 |
+| [Starting From Nothing](./practice/python/starting-from-nothing) | Python | Easy | 2026-12-13 |
 
 <!-- datadriven:index:end -->
 
